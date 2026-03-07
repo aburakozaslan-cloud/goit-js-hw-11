@@ -12,6 +12,9 @@ jobs:
         uses: actions/checkout@v2.3.1
 
       - name: Install and build 🔧
+        env:
+          VITE_API_KEY: ${{ secrets.VITE_API_KEY }}
+          VITE_BASE_URL: ${{ secrets.VITE_BASE_URL }}
         run: |
           npm install
           npm run build
