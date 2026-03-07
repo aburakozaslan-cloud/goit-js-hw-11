@@ -13,16 +13,8 @@
 body {
   font-family: 'Montserrat', sans-serif;
   background-color: #f1f1f1;
-  min-height: 100vh;
-  color: #333;
 }
 
-/* ===== MAIN ===== */
-main {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
 
 /* ===== FORM ===== */
 #search-form {
@@ -90,8 +82,8 @@ background-color: #6C8CFF;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 24px;
-  max-width: 1200px;
-  margin: 32px auto;
+  max-width: 100%;
+  margin: 32px 20px;
 }
 
 /* ===== GALLERY ITEM ===== */
