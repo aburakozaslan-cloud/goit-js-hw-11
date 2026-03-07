@@ -34,7 +34,7 @@ body {
   border: 1px solid #808080;
   border-radius: 4px;
   outline: none;
- 
+
 }
 
 #search-form input[type="text"]::placeholder {
@@ -69,7 +69,7 @@ body {
 }
 
 #search-form button[type="submit"]:hover {
-background-color: #6C8CFF;
+  background-color: #6C8CFF;
 }
 
 #search-form button[type="submit"]:active {
@@ -144,7 +144,7 @@ span {
   position: relative;
   width: 100px;
   height: 100px;
-  
+
 }
 
 .loader:before,
