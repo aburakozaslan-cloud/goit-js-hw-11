@@ -1,22 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Goit-Hw-Js-11</title>
-   <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-  
-
     <main>
-      
-     
+      <form id="search-form">
+        <input
+          type="text"
+          name="searchQuery"
+          placeholder="Search images..."
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+      <div id="loader" class="is-hidden loader"></div>
+      <ul id="gallery"></ul>
     </main>
-
-
-
-  <script src="./js/main.js"></script>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>
